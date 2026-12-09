@@ -1,14 +1,17 @@
-MY FIRST PROJECT
-welcome to my first GitHub repository
+# MY FIRST PROJECT
+welcome to my first GitHub repository!
 
-ABOUT ME
+## ABOUT ME
+
 I am a bsc.it student exploring technology and developing  programming skills.
 
-MY LEARNING GOALS
-*learn git and github
-*improve programming skills 
-*explore web development
-*learn AI and tecnologies
+## MY LEARNING GOALS
 
-PROGRESS
+* learn git and github
+* improve programming skills 
+* explore web development
+* learn AI and tecnologies
+
+## PROGRESS
+
 this is my first project in my career development journey
