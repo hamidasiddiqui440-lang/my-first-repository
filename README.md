@@ -15,3 +15,6 @@ I am a bsc.it student exploring technology and developing  programming skills.
 ## PROGRESS
 
 this is my first project in my career development journey
+
+# DAY-2
+
