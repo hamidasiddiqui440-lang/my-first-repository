@@ -16,5 +16,28 @@ I am a bsc.it student exploring technology and developing  programming skills.
 
 this is my first project in my career development journey
 
-# DAY-2
+# Day 1 - Understanding GitHub
 
+Today I learned:
+
+- GitHub is an online platform for managing projects.
+- A repository is a folder that stores project files.
+- README explains what a project is about.
+- A commit is a saved record of changes.
+
+My goal:
+Learn GitHub and build a strong foundation for becoming an Applied AI Engineer.
+
+# Day 2 - Git Basics
+
+Today I learned:
+
+- Git tracks changes in project files.
+- A commit saves a record of changes.
+- A branch allows separate development.
+- git add selects changes to be committed.
+- git commit saves changes locally.
+- git push uploads changes to GitHub.
+
+My goal:
+Understand Git and GitHub and learn how to manage my projects.
