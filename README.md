@@ -41,3 +41,15 @@ Today I learned:
 
 My goal:
 Understand Git and GitHub and learn how to manage my projects.
+
+# Day 3 - Understanding Commit History
+
+Today I learned:
+
+- Commit history shows previous changes.
+- Every commit has a message.
+- Commits help track project progress.
+- I can view my previous changes on GitHub.
+
+My goal:
+Learn how to track and manage changes in my projects.
